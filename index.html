@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L2W Service Blueprint Map</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=20260523-rewrite-5" />
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-prep" viewBox="0 0 24 24"><path d="M8 5h8a2 2 0 0 1 2 2v13H6V7a2 2 0 0 1 2-2Z" /><path d="M9 5V3h6v2M9 10h6M9 14h6M9 18h4" /></symbol>
+      <symbol id="icon-training" viewBox="0 0 24 24"><path d="M4 5h16v11H4Z" /><path d="M8 20h8M12 16v4M8 9h8M8 12h5" /></symbol>
+      <symbol id="icon-outreach" viewBox="0 0 24 24"><path d="M4 12h4l10-5v10L8 12" /><path d="M8 12v5a2 2 0 0 0 2 2h1M18 9a4 4 0 0 1 0 6" /></symbol>
+      <symbol id="icon-referral" viewBox="0 0 24 24"><path d="M7 7h10M7 17h10M7 7v10" /><circle cx="6" cy="7" r="3" /><circle cx="18" cy="7" r="3" /><circle cx="18" cy="17" r="3" /></symbol>
+      <symbol id="icon-invite" viewBox="0 0 24 24"><path d="M7 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4c0 1-1 2-2 2A17 17 0 0 1 4 6c0-1 1-2 3-2Z" /></symbol>
+      <symbol id="icon-visit" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7" /><path d="M6 10v10h12V10M10 20v-6h4v6" /></symbol>
+      <symbol id="icon-participation" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3" /><circle cx="16" cy="8" r="3" /><path d="M4 20c.5-4 3-6 6-6M14 14c3 0 5.5 2 6 6" /></symbol>
+      <symbol id="icon-follow" viewBox="0 0 24 24"><path d="M5 6h14v10H9l-4 4Z" /><path d="M8 10h8M8 13h5" /></symbol>
+      <symbol id="icon-report" viewBox="0 0 24 24"><path d="M5 20V5h14v15Z" /><path d="M9 16v-4M12 16V8M15 16v-6" /></symbol>
+      <symbol id="icon-exit" viewBox="0 0 24 24"><path d="M5 8h14v12H5Z" /><path d="M8 8V5h8v3M9 13h6" /></symbol>
+      <symbol id="icon-worker" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5" /><path d="M10 9l4 2 3 4M14 11l-3 4-4 1M11 15l-1 5M15 15l3 5" /></symbol>
+      <symbol id="icon-salc" viewBox="0 0 24 24"><path d="M4 20V7l8-4 8 4v13Z" /><path d="M8 20v-5h8v5M8 9h.01M12 9h.01M16 9h.01M8 12h.01M12 12h.01M16 12h.01" /></symbol>
+      <symbol id="icon-oacao" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6Z" /><path d="m8.5 12 2.2 2.2 4.8-5" /></symbol>
+      <symbol id="icon-hub" viewBox="0 0 24 24"><path d="M5 5h6v15H5ZM13 5h6v15h-6Z" /><path d="M8 8h.01M16 8h.01M8 12h.01M16 12h.01" /></symbol>
+      <symbol id="icon-manager" viewBox="0 0 24 24"><path d="M4 7h7l2 3h7v9H4Z" /><path d="M4 10h16" /></symbol>
+      <symbol id="icon-champion" viewBox="0 0 24 24"><path d="M7 12 4 15a2 2 0 0 0 0 3l1 1 5-5M17 12l3 3a2 2 0 0 1 0 3l-1 1-5-5" /><path d="M9 12h6l2-2-3-3-2 2-2-2-3 3Z" /></symbol>
+    </svg>
+
+    <main class="app-shell" aria-label="Interactive L2W service blueprint map">
+      <section class="blueprint-frame" aria-label="L2W Knowledge Hub service blueprint">
+        <header class="map-header">
+          <div class="title-lockup">
+            <p>L2W Knowledge Hub</p>
+            <h1>Service Blueprint Map</h1>
+          </div>
+          <span>Future-state support system / link worker journey</span>
+        </header>
+
+        <section id="blueprint-board" class="blueprint-board" aria-label="Service blueprint map">
+          <section class="journey-zone" aria-label="Journey paths">
+            <div class="journey-title">Journey Paths</div>
+            <div class="shared-label">Shared Service Journey</div>
+
+            <div class="persona-card is-new">
+              <span class="persona-icon"><svg class="icon-glyph"><use href="#icon-worker"></use></svg></span>
+              <div class="persona-copy"><strong>New Link Worker</strong><p>Starts from the beginning with onboarding and setup.</p></div>
+            </div>
+            <div class="persona-card is-current">
+              <span class="persona-icon"><svg class="icon-glyph"><use href="#icon-worker"></use></svg></span>
+              <div class="persona-copy"><strong>Current Link Worker</strong><p>Joins the service journey at outreach.</p></div>
+            </div>
+
+            <span class="stage-number" style="grid-column:2;">Stage 1</span>
+            <span class="stage-number" style="grid-column:3;">Stage 2</span>
+            <span class="stage-number" style="grid-column:4;">Stage 3</span>
+            <span class="stage-number" style="grid-column:5;">Stage 4</span>
+            <span class="stage-number" style="grid-column:6;">Stage 5</span>
+            <span class="stage-number" style="grid-column:7;">Stage 6</span>
+            <span class="stage-number" style="grid-column:8;">Stage 7</span>
+            <span class="stage-number" style="grid-column:9;">Stage 8</span>
+            <span class="stage-number" style="grid-column:10;">Stage 9</span>
+            <span class="stage-number" style="grid-column:11;">Stage 10</span>
+
+            <button class="journey-stage" style="grid-column:2; --stage-color:#2c7b7b;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-prep"></use></svg></span><span class="stage-label">Prep</span><strong class="stage-action">Start role</strong><span class="stage-copy">Hub access, role basics</span></button>
+            <button class="journey-stage" style="grid-column:3; --stage-color:#7a8b4e;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-training"></use></svg></span><span class="stage-label">Training</span><strong class="stage-action">Build confidence</strong><span class="stage-copy">Modules and practice</span></button>
+            <button class="journey-stage" style="grid-column:4; --stage-color:#c9783c;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-outreach"></use></svg></span><span class="stage-label">Outreach</span><strong class="stage-action">Build referral base</strong><span class="stage-copy">Partner outreach and local ties</span></button>
+            <button class="journey-stage" style="grid-column:5; --stage-color:#4aa3c5;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-referral"></use></svg></span><span class="stage-label">Referral</span><strong class="stage-action">Log referral</strong><span class="stage-copy">Confirm and record</span></button>
+            <button class="journey-stage" style="grid-column:6; --stage-color:#76568a;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-invite"></use></svg></span><span class="stage-label">Invite</span><strong class="stage-action">Make first contact</strong><span class="stage-copy">Explain L2W, learn needs</span></button>
+            <button class="journey-stage" style="grid-column:7; --stage-color:#2c7b7b;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-visit"></use></svg></span><span class="stage-label">First Visit</span><strong class="stage-action">Welcome participant</strong><span class="stage-copy">Tour, forms, intro</span></button>
+            <button class="journey-stage" style="grid-column:8; --stage-color:#7a8b4e;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-participation"></use></svg></span><span class="stage-label">Participation</span><strong class="stage-action">Monitor engagement</strong><span class="stage-copy">Attendance and re-engagement</span></button>
+            <button class="journey-stage" style="grid-column:9; --stage-color:#ad6a6d;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-follow"></use></svg></span><span class="stage-label">Follow Up</span><strong class="stage-action">Check in</strong><span class="stage-copy">3, 6, 12 month rhythm</span></button>
+            <button class="journey-stage" style="grid-column:10; --stage-color:#76568a;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-report"></use></svg></span><span class="stage-label">Report</span><strong class="stage-action">Complete reports</strong><span class="stage-copy">Templates and evidence</span></button>
+            <button class="journey-stage" style="grid-column:11; --stage-color:#a35d48;" type="button"><span class="stage-icon"><svg class="icon-glyph"><use href="#icon-exit"></use></svg></span><span class="stage-label">Exit</span><strong class="stage-action">Prepare handoff</strong><span class="stage-copy">Resources and local notes</span></button>
+
+            <div class="journey-route" aria-hidden="true">
+              <svg class="journey-svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+                <path class="route-drop" d="M50 5V16 M150 5V16 M250 5V45 M350 5V45 M450 5V45 M550 5V45 M650 5V45 M750 5V45 M850 5V45 M950 5V45" />
+                <path class="route-drop" d="M250 45V100 M350 45V100 M450 45V100 M550 45V100 M650 45V100 M750 45V100 M850 45V100 M950 45V100" />
+                <path class="route-line route-new" d="M-10 16H50H150C205 16 190 45 250 45" />
+                <path class="route-line route-current" d="M-10 82H174C220 82 188 45 250 45" />
+                <path class="route-line route-shared" d="M250 45H985" />
+              </svg>
+              <span class="route-dot new" style="left:-1%;top:16%;"></span>
+              <span class="route-dot current" style="left:-1%;top:82%;"></span>
+              <span class="route-node new-node" style="left:5%;top:16%;"></span>
+              <span class="route-node new-node" style="left:15%;top:16%;"></span>
+              <span class="route-merge" style="left:25%;top:45%;"></span>
+              <span class="route-node" style="left:35%;top:45%;"></span>
+              <span class="route-node" style="left:45%;top:45%;"></span>
+              <span class="route-node" style="left:55%;top:45%;"></span>
+              <span class="route-node" style="left:65%;top:45%;"></span>
+              <span class="route-node" style="left:75%;top:45%;"></span>
+              <span class="route-node" style="left:85%;top:45%;"></span>
+              <span class="route-node" style="left:95%;top:45%;"></span>
+            </div>
+
+            <div class="merge-note"><strong>Merge point</strong><span>Both paths join here and follow the same service journey.</span></div>
+          </section>
+
+          <section class="lanes-zone" aria-label="Blueprint support rows">
+            <div class="service-line" style="grid-column:1 / -1;grid-row:1;"><span>Line of interaction</span></div>
+            <div class="section-label" style="grid-column:1;grid-row:2;">Front Stage</div>
+            <div class="lane-name" style="grid-column:1;grid-row:3;">SALC</div>
+            <button class="map-card card-salc" style="grid-column:2;grid-row:3;" type="button"><b>Local orientation</b><span>Centre context</span></button>
+            <button class="map-card card-salc" style="grid-column:3;grid-row:3;" type="button"><b>Training time</b><span>Shadowing support</span></button>
+            <button class="map-card card-salc" style="grid-column:4;grid-row:3;" type="button"><b>Local materials</b><span>Programs, schedules</span></button>
+            <button class="map-card card-salc" style="grid-column:5;grid-row:3;" type="button"><b>Referral channel</b><span>Receive and route</span></button>
+            <button class="map-card card-salc" style="grid-column:6;grid-row:3;" type="button"><b>Program context</b><span>Concrete options</span></button>
+            <button class="map-card card-salc" style="grid-column:7;grid-row:3;" type="button"><b>Welcome support</b><span>Tour and enrolment</span></button>
+            <button class="map-card card-salc" style="grid-column:8;grid-row:3;" type="button"><b>Program delivery</b><span>Activities, connection</span></button>
+            <button class="map-card card-salc" style="grid-column:9;grid-row:3;" type="button"><b>Follow-up capacity</b><span>Space and admin</span></button>
+            <button class="map-card card-salc" style="grid-column:10;grid-row:3;" type="button"><b>Financial admin</b><span>Report inputs</span></button>
+            <button class="map-card card-salc" style="grid-column:11;grid-row:3;" type="button"><b>Role transition</b><span>Local handoff</span></button>
+            <div class="lane-name" style="grid-column:1;grid-row:4;">OACAO</div>
+            <button class="map-card card-oacao" style="grid-column:2;grid-row:4;" type="button"><b>Program enrolment</b><span>Credentials, starter path</span></button>
+            <button class="map-card card-oacao" style="grid-column:3;grid-row:4;" type="button"><b>Learning cadence</b><span>Workshops, updates</span></button>
+            <button class="map-card card-oacao" style="grid-column:4;grid-row:4;" type="button"><b>Program messaging</b><span>Approved guidance</span></button>
+            <button class="map-card card-oacao" style="grid-column:9 / span 2;grid-row:4;" type="button"><b>Reporting support</b><span>Deadlines and tools</span></button>
+            <button class="map-card card-oacao" style="grid-column:11;grid-row:4;" type="button"><b>Continuity signal</b><span>Next-staff onboarding</span></button>
+            <div class="lane-name" style="grid-column:1;grid-row:5;">Knowledge Hub</div>
+            <button class="map-card card-hub" style="grid-column:2;grid-row:5;" type="button"><b>Onboarding guide</b><span>Start-here resources</span></button>
+            <button class="map-card card-hub" style="grid-column:3;grid-row:5;" type="button"><b>Learning library</b><span>Modules, videos, FAQs</span></button>
+            <button class="map-card card-hub" style="grid-column:4;grid-row:5;" type="button"><b>Outreach kit</b><span>Templates, examples</span></button>
+            <button class="map-card card-hub" style="grid-column:5;grid-row:5;" type="button"><b>Referral workflow</b><span>Steps and documents</span></button>
+            <button class="map-card card-hub" style="grid-column:6;grid-row:5;" type="button"><b>Invite scripts</b><span>Forms, scripts, call guidance</span></button>
+            <button class="map-card card-hub" style="grid-column:7;grid-row:5;" type="button"><b>First visit support</b><span>Workflow, comfort cues</span></button>
+            <button class="map-card card-hub" style="grid-column:8;grid-row:5;" type="button"><b>Participation support</b><span>Tracking, re-engage</span></button>
+            <button class="map-card card-hub" style="grid-column:9;grid-row:5;" type="button"><b>Follow-up templates</b><span>Scripts, surveys, stories</span></button>
+            <button class="map-card card-hub" style="grid-column:10;grid-row:5;" type="button"><b>Reporting help</b><span>Field explainers</span></button>
+            <button class="map-card card-hub" style="grid-column:11;grid-row:5;" type="button"><b>Continuity archive</b><span>Resources, local notes</span></button>
+            <div class="lane-name" style="grid-column:1;grid-row:6;">Champion Support</div>
+            <button class="map-card card-champion" style="grid-column:2 / span 2;grid-row:6;" type="button"><b>Peer onboarding help</b><span>New centres ask practical setup questions</span></button>
+            <button class="map-card card-champion" style="grid-column:6 / span 2;grid-row:6;" type="button"><b>Conversation coaching</b><span>Handling hesitant or anxious participants</span></button>
+            <button class="map-card card-champion" style="grid-column:8 / span 2;grid-row:6;" type="button"><b>Shared practice examples</b><span>What other SALCs tried and learned</span></button>
+            <button class="map-card card-champion" style="grid-column:10 / span 2;grid-row:6;" type="button"><b>Transition support</b><span>Helping next workers inherit practice</span></button>
+            <div class="service-line" style="grid-column:1 / -1;grid-row:7;"><span>Line of visibility</span></div>
+            <div class="section-label back" style="grid-column:1;grid-row:8;">Back Stage</div>
+            <div class="lane-name" style="grid-column:1;grid-row:9;">Knowledge Manager</div>
+            <button class="map-card card-manager" style="grid-column:2;grid-row:9;" type="button"><b>Onboarding content</b><span>Playbook</span></button>
+            <button class="map-card card-manager" style="grid-column:3;grid-row:9;" type="button"><b>Training records</b><span>Recordings</span></button>
+            <button class="map-card card-manager" style="grid-column:4;grid-row:9;" type="button"><b>Outreach materials</b><span>Templates</span></button>
+            <button class="map-card card-manager" style="grid-column:5;grid-row:9;" type="button"><b>Referral guidance</b><span>Fields and FAQs</span></button>
+            <button class="map-card card-manager" style="grid-column:6;grid-row:9;" type="button"><b>Invite patterns</b><span>Questions to guidance</span></button>
+            <button class="map-card card-manager" style="grid-column:7;grid-row:9;" type="button"><b>Visit insights</b><span>Examples</span></button>
+            <button class="map-card card-manager" style="grid-column:8;grid-row:9;" type="button"><b>Template updates</b><span>Pattern changes</span></button>
+            <button class="map-card card-manager" style="grid-column:9;grid-row:9;" type="button"><b>Follow-up updates</b><span>Forms and scripts</span></button>
+            <button class="map-card card-manager" style="grid-column:10;grid-row:9;" type="button"><b>Hub updates</b><span>Reporting changes</span></button>
+            <button class="map-card card-manager" style="grid-column:11;grid-row:9;" type="button"><b>Archive hygiene</b><span>Tags, handoff</span></button>
+            <button class="band-card" style="grid-column:2 / -1;grid-row:10;" type="button"><b>Maintains Knowledge Hub resources, templates, guides, searchable tags, official updates, and peer examples across the full service.</b></button>
+            <button class="band-card" style="grid-column:2 / -1;grid-row:11;" type="button"><b>Builds AI practice scenarios from real link worker challenges: unclear referrals, anxious first visits, hesitant calls, re-engagement, and reporting uncertainty.</b></button>
+          </section>
+        </section>
+
+        <footer id="role-filters" class="role-filters" aria-label="Role filters">
+          <button class="role-pill is-active" type="button"><span class="role-icon" style="--role-color:#2c7b7b;"><svg class="icon-glyph"><use href="#icon-worker"></use></svg></span>Link Worker</button>
+          <button class="role-pill is-active" type="button"><span class="role-icon" style="--role-color:#76568a;"><svg class="icon-glyph"><use href="#icon-salc"></use></svg></span>SALC</button>
+          <button class="role-pill is-active" type="button"><span class="role-icon" style="--role-color:#c9783c;"><svg class="icon-glyph"><use href="#icon-oacao"></use></svg></span>OACAO</button>
+          <button class="role-pill is-active" type="button"><span class="role-icon" style="--role-color:#f0b84f;"><svg class="icon-glyph"><use href="#icon-hub"></use></svg></span>Knowledge Hub</button>
+          <button class="role-pill is-active" type="button"><span class="role-icon" style="--role-color:#ad6a6d;"><svg class="icon-glyph"><use href="#icon-manager"></use></svg></span>Knowledge Manager</button>
+          <button class="role-pill is-active" type="button"><span class="role-icon" style="--role-color:#4aa3c5;"><svg class="icon-glyph"><use href="#icon-champion"></use></svg></span>Champion Support</button>
+        </footer>
+      </section>
+
+      <div id="detail-overlay" class="detail-overlay" hidden>
+        <aside class="detail-panel" role="dialog" aria-modal="true" aria-labelledby="activity-title">
+          <button id="close-button" class="close-button" type="button" aria-label="Close details">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+          </button>
+
+          <section class="activity-hero">
+            <span id="activity-role" class="activity-role">Link Worker</span>
+            <h2 id="activity-title">Start role</h2>
+            <p id="activity-summary">Hub access, role basics</p>
+          </section>
+
+          <section class="activity-body">
+            <article class="activity-main">
+              <span class="focus-label">What happens here</span>
+              <ul id="activity-bullets"></ul>
+            </article>
+
+            <aside class="activity-context">
+              <article>
+                <span class="focus-label">Map card</span>
+                <p id="activity-card-copy">Hub access, role basics</p>
+              </article>
+              <article>
+                <span class="focus-label">Related support</span>
+                <p id="activity-support">Welcome email, Hub login, Getting Started playbook, role overview, local centre orientation, continuity checklist.</p>
+              </article>
+              <article>
+                <span class="focus-label">Why it matters</span>
+                <p id="activity-purpose">This turns the map box into a specific operational action.</p>
+              </article>
+            </aside>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <script src="./script.js?v=20260523-rewrite-1"></script>
+  </body>
+</html>
